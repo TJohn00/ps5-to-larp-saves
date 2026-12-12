@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Local archives and user parameter files (never commit)
+*.zip
+*.rar
+7952987A/
+decrypted/
+params.py
+.cache/

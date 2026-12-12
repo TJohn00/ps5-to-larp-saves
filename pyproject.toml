@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ps5-to-larp-saves"
+version = "0.1.0"
+description = "Clean-room CLI for converting decrypted PS5 ASAV v1 saves to LARP ASAV v2 layout"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["ps5", "larp", "asav", "save-converter", "garlictransfer"]
+
+[project.optional-dependencies]
+fast = ["cryptography>=41.0"]
+
+[project.scripts]
+ps5-to-larp = "ps5_to_larp:main"
+
+[tool.setuptools]
+py-modules = ["ps5_to_larp"]
